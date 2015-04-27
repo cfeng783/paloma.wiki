@@ -13,3 +13,12 @@ In the 11th international conference on Quantitative Evaluation of Systems (QEST
 [Preprint version.](https://dl.dropboxusercontent.com/u/61208698/qest2015.pdf)
 
 
+# The PALOMA Eclipse Plug-in
+The **PALOMA Eclipse Plug-in** is a fully-featured development environment for PALOMA modelling.
+* Built on the powerful Eclipse rich client platform
+* Implemented in Java
+* Available for Windows, Mac OS X, and Linux
+* Editor and compiler for PALOMA models
+* Support stochastic Gillespie simulation of PALOMA models
+* Automatic generation of Matlab scripts for numerical simulation of PALOMA models
+* Results plot built-in 
