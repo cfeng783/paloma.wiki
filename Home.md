@@ -1,5 +1,4 @@
 # PALOMA at a glance
-------------------------------------------------------------------------------------------------------
 **PALOMA** is a language for the modelling and the analysis of systems composed by a multitude of spatially distributed interacting agents, whose spatial location is also relevant in determining their interaction.
 
 
