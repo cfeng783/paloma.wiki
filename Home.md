@@ -22,3 +22,5 @@ The **PALOMA Eclipse Plug-in** is a fully-featured development environment for P
 * Support stochastic Gillespie simulation of PALOMA models
 * Automatic generation of Matlab scripts for numerical simulation of PALOMA models
 * Results plot built-in 
+
+You can download the [User Manual for the PALOMA Eclipse Plug-in](https://dl.dropboxusercontent.com/u/61208698/usermanual.pdf) to see how to install and use the plug-in.
