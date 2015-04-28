@@ -10,7 +10,7 @@ You can find a detailed description of the language in the following paper:
 _PALOMA: A Process Algebra for Located Markovian Agents._
 Cheng Feng and Jane Hillston.
 In the 11th international conference on Quantitative Evaluation of Systems (QEST 2014).
-[Preprint version.](https://dl.dropboxusercontent.com/u/61208698/paloma.pdf)
+[Preprint version.](http://groups.inf.ed.ac.uk/paloma/paloma.pdf)
 
 
 # The PALOMA Eclipse Plug-in
@@ -23,4 +23,4 @@ The **PALOMA Eclipse Plug-in** is a fully-featured development environment for P
 * Automatic generation of Matlab scripts for numerical simulation of PALOMA models
 * Results plot built-in 
 
-You can download the [User Manual for the PALOMA Eclipse Plug-in](https://dl.dropboxusercontent.com/u/61208698/usermanual.pdf) to see how to install and use the plug-in.
+You can download the [User Manual for the PALOMA Eclipse Plug-in](http://groups.inf.ed.ac.uk/paloma/usermanual.pdf) to see how to install and use the plug-in.
