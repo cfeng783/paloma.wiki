@@ -5,7 +5,7 @@
 
 
 
-You can find a detailed description of the language in the following paper:
+You can find a detailed description of the language in the following papers:
 
 _PALOMA: A Process Algebra for Located Markovian Agents._
 Cheng Feng and Jane Hillston.
