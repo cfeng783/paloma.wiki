@@ -29,3 +29,10 @@ The **PALOMA Eclipse Plug-in** is a fully-featured development environment for P
 * Results plot built-in 
 
 You can download the [User Manual for the PALOMA Eclipse Plug-in](http://groups.inf.ed.ac.uk/paloma/usermanual.pdf) to see how to install and use the plug-in.
+
+
+# Example models
+Here are some example PALOMA models:
+* A SIR model for disease spread. [link](http://groups.inf.ed.ac.uk/paloma/SIR.paloma)
+* A city bike-sharing model with 4 station. [link](http://groups.inf.ed.ac.uk/paloma/bike.paloma)
+* A model which represents workers travel among communities to do tasks for residents. [link](http://groups.inf.ed.ac.uk/paloma/example.paloma)
