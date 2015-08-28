@@ -13,10 +13,6 @@ In the 11th international conference on Quantitative Evaluation of Systems (QEST
 [Preprint version.](http://groups.inf.ed.ac.uk/paloma/paloma.pdf)
 
 
-_Automatic moment-closure approximation of spatially distributed collective adaptive systems._
-Cheng Feng, Jane Hillston, and Vashti Galpin.
-[link.](http://groups.inf.ed.ac.uk/paloma/mc.pdf)
-
 
 # The PALOMA Eclipse Plug-in
 The **PALOMA Eclipse Plug-in** is a fully-featured development environment for PALOMA modelling.
