@@ -12,7 +12,10 @@ Cheng Feng and Jane Hillston.
 In the 11th international conference on Quantitative Evaluation of Systems (QEST 2014).
 [Preprint version.](http://groups.inf.ed.ac.uk/paloma/paloma.pdf)
 
-
+_Speed-Up of Stochastic Simulation of PCTMC Models by Statistical Model Reduction._
+Cheng Feng and Jane Hillston.
+In the 12th European Workshop on Computer Performance Engineering (EPEW 2015).
+[Preprint version.](http://groups.inf.ed.ac.uk/paloma/statpctmc.pdf)
 
 # The PALOMA Eclipse Plug-in
 The **PALOMA Eclipse Plug-in** is a fully-featured development environment for PALOMA modelling.
