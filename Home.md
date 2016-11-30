@@ -32,6 +32,6 @@ You can download the [User Manual for the PALOMA Eclipse Plug-in](http://groups.
 
 # Example models
 Here are three PALOMA models which are used in the TOMACS paper :
-* A SIR model for disease spread. [link](http://groups.inf.ed.ac.uk/paloma/SIR.paloma)
-* A city bike-sharing model with 4 station. [link](http://groups.inf.ed.ac.uk/paloma/bike.paloma)
-* A model which represents workers travel among communities to do tasks for residents. [link](http://groups.inf.ed.ac.uk/paloma/example.paloma)
+* A household SIS model. [link](https://github.com/cfeng783/paloma/blob/master/HouseholdSIS.paloma)
+* A wireless sensor network model. [link](https://github.com/cfeng783/paloma/blob/master/pheromone.paloma)
+* A city bike-sharing model. [link](https://github.com/cfeng783/paloma/blob/master/bikeSharing.paloma)
